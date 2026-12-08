@@ -1,3 +1,117 @@
+IIT Electronics Clubs – Official Websites
+
+
+
+
+
+
+
+
+
+
+1. IIT Kanpur – Electronics Club
+Official Electronics Club WebsiteEmbedded Systems, IoT, VLSI, AI, Robotics
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. IIT Madras – Electronics Club
+Official Electronics Club WebsitePCB Design, Digital Design, IoT, Robotics, ML
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. IIT Bombay – Electronics & Robotics Club
+Official Club WebsiteElectronics, Robotics, Workshops, Hackathons
+
+
+
+
+
+
+
+
+
+
+
+
+
+4. IIT Guwahati – Electronics Club
+Official Electronics Club WebsiteHands-on Electronics, Projects, Mentorship
+
+
+
+
+
+
+
+
+
+
+
+
+
+5. IIT Hyderabad – Elektronica
+Club GitHubSignal Processing, Sensors, Embedded Systems
+
+
+
+
+
+
+
+
+
+
+
+
+
+6. IIT Dharwad – Electronics Club
+IIT Dharwad Official WebsiteElectronics Club contact: electronicsclub@iitdh.ac.in
+
+
+
+
+
+7. IIT Bhilai – Electromos
+IIT Bhilai Club InformationIoT, Embedded Systems, Circuit Design
+
+
+
+
+
+
+
+
+
+
+
+
+
+8. IIT Guwahati – Technical Board
+Technical Board WebsiteElectronics, Robotics, Projects and Technical Clubs
+
+
+
+
 # Electronics-Club-IIT-Bombay-The-electronics-enthusiasts-of-IITB
 Want to know how a computer works, or how to design a weird circuit? Well, this is the place for you!  The Electronics Club is a community of electronics hobbyists and enthusiasts within IIT, Bombay. We conduct various events and sessions through out the year to bring out the techie in you. The newly commissioned Tinkerers’ Lab provides an excellen
 
