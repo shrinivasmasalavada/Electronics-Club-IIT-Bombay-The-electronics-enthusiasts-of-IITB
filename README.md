@@ -195,7 +195,90 @@ Research and development in AI, Electronics and Computer Technology.
 3. [NIT Trichy – ECE Association](https://www.nitt.edu/home/academics/departments/ece/ece_association/?utm_source=chatgpt.com) — Student community and mentorship.
 4. [NITK – Vidyut](https://acm.nitk.ac.in/sigs/3?utm_source=chatgpt.com) — Electronics technical activities.
 
+1. IIIT Electronics Club websites
 
+
+
+
+
+
+
+
+
+
+1. IIIT Hyderabad – Electronics and Robotics Club
+Highly recommended
+Official Club WebsiteElectronics, robotics, intelligent machines, projects and competitions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. IIIT Delhi – Electroholics
+Best electronics reference
+Official Electroholics WebsiteCircuit design, Arduino, microcontrollers, hardware projects and open source.
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. IIIT Delhi – Cyborg
+Official WebsiteRobotics, AI, autonomous systems and hardware/software projects.
+
+
+
+
+
+
+
+
+
+
+
+
+
+4. IIIT Bangalore – Enigma Robotics Club
+Official Clubs DirectoryRobotics workshops and hands-on projects.
+
+
+
+
+
+
+
+
+
+
+
+
+
+5. IIITDM Jabalpur – Electronics and Robotics Society
+Official Clubs DirectoryElectronics, robotics, fabrication and technical activities.
+
+
+
+2. IIIT official club directories
+Institute	Website
+IIIT Hyderabad	Clubs Directory
+IIIT Delhi	Student Council Clubs
+IIIT Bangalore	Clubs
+IIITDM Jabalpur	Gymkhana Clubs
 
 # Electronics-Club-IIT-Bombay-The-electronics-enthusiasts-of-IITB
 Want to know how a computer works, or how to design a weird circuit? Well, this is the place for you!  The Electronics Club is a community of electronics hobbyists and enthusiasts within IIT, Bombay. We conduct various events and sessions through out the year to bring out the techie in you. The newly commissioned Tinkerers’ Lab provides an excellen
