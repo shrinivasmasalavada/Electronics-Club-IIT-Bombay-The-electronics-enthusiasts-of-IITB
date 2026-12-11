@@ -271,7 +271,85 @@ Official Clubs DirectoryRobotics workshops and hands-on projects.
 5. IIITDM Jabalpur – Electronics and Robotics Society
 Official Clubs DirectoryElectronics, robotics, fabrication and technical activities.
 
+1. IISc – Student Clubs
 
+
+
+
+
+
+
+
+
+
+1. VICHARAKA – Robotics Club
+Best match for your interests
+Official Website- ROS / ROS2
+- Embedded Firmware
+- Machine Vision
+- Drone workshops
+- Mars Rover projects
+- Robotics laboratory
+Student-run robotics club established in 2024. 
+vicharaka.iisc.ac.in+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. IEEE IISc Student Branch
+Official Website- Electronics and Communication
+- Signal Processing
+- Sensors
+- Industrial Electronics
+- Photonics
+- Technical workshops
+  
+  LinkedIn+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. Engineering Club
+Club Reference- Electronics experiments
+- Component-level learning
+- Hardware prototyping
+- Practical engineering
+
+
+
+
+
+
+
+
+
+
+
+
+
+4. Databased – Computer Science Club
+Official Student Clubs Directory- Programming
+- Computer Science
+- Data Science
 
 2. IIIT official club directories
 Institute	Website
